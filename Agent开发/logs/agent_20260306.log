@@ -1,0 +1,7 @@
+[2026-03-06 14:39:30,028]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有1条消息。
+[2026-03-06 14:39:30,028]-[DEBUG]-[middleware.py:46]-[log_before_model]HumanMessage | 给我推荐一款扫地机器人
+[2026-03-06 14:39:33,412]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：rag_summarize
+[2026-03-06 14:39:33,412]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{'query': '扫地机器人选购指南'}
+[2026-03-06 14:39:41,525]-[INFO]-[middleware.py:30]-[tool monitor]工具rag_summarize调用成功
+[2026-03-06 14:39:41,528]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有3条消息。
+[2026-03-06 14:39:41,528]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | 选购扫地机器人应根据使用场景明确需求：独居小户型注重轻便灵活，多口或宠物家庭需高吸力（≥3000Pa，地毯建议≥4000Pa）和防缠绕主刷。优先选择激光导航（精准抗干扰）或视觉导航（性价比高，避免强光）。机身高度应≤7.5cm以进入低矮空间，越障能力需≥2cm应对门槛。过敏体质建议配备H13级HEPA滤网。预算3000元内可选激光导航+旋转拖布基础款，5000元以上可考虑自动集尘与热风烘干功能。建议参考真实用户评价，并在条件允许时现场试用，重点考察导航、避障、吸力及拖地效果。

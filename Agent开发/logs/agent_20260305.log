@@ -1,0 +1,33 @@
+[2026-03-05 13:05:31,548]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\扫地机器人100问.pdf的md5值6d726f4604d9e7ebcf59a932ae9e9c00已存入向量库
+[2026-03-05 13:05:36,773]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\扫地机器人100问2.txt的md5值a29a4ba5a539a2a462def8f91eb98ccc已存入向量库
+[2026-03-05 13:05:42,768]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\扫拖一体机器人100问.txt的md5值d294281a5769e0a3d1455fbf637ee572已存入向量库
+[2026-03-05 13:05:51,806]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\故障排除.txt的md5值928c24dbdeeb1c0a109f5620c8bac429已存入向量库
+[2026-03-05 13:05:58,418]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\维护保养.txt的md5值fc539588792a89ff842cf241cf822de1已存入向量库
+[2026-03-05 13:06:03,130]-[INFO]-[vector_store.py:101]-[文件读取]文件d:\python_project\RAG_proj\Agent开发\data\选购指南.txt的md5值94bd6c0b4283b8524f4e8dfc5b72f8ab已存入向量库
+[2026-03-05 18:05:34,923]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有1条消息。
+[2026-03-05 18:05:34,923]-[DEBUG]-[middleware.py:46]-[log_before_model]HumanMessage | 给我生成我的使用报告
+[2026-03-05 18:05:38,667]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：fill_context_for_report
+[2026-03-05 18:05:38,667]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{}
+[2026-03-05 18:05:38,668]-[INFO]-[middleware.py:30]-[tool monitor]工具fill_context_for_report调用成功
+[2026-03-05 18:05:38,668]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有3条消息。
+[2026-03-05 18:05:38,668]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | fill_context_for_report已调用
+[2026-03-05 18:05:43,060]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：get_user_id
+[2026-03-05 18:05:43,060]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{}
+[2026-03-05 18:05:43,061]-[INFO]-[middleware.py:30]-[tool monitor]工具get_user_id调用成功
+[2026-03-05 18:05:43,062]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有5条消息。
+[2026-03-05 18:05:43,062]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | 1001
+[2026-03-05 18:05:46,603]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：get_current_month
+[2026-03-05 18:05:46,604]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{}
+[2026-03-05 18:05:46,605]-[INFO]-[middleware.py:30]-[tool monitor]工具get_current_month调用成功
+[2026-03-05 18:05:46,606]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有7条消息。
+[2026-03-05 18:05:46,606]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | 2025-01
+[2026-03-05 18:05:48,808]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：fetch_external_data
+[2026-03-05 18:05:48,808]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{'user_id': '1001', 'month': '2025-01'}
+[2026-03-05 18:05:48,809]-[INFO]-[middleware.py:30]-[tool monitor]工具fetch_external_data调用成功
+[2026-03-05 18:05:48,811]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有9条消息。
+[2026-03-05 18:05:48,811]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | {"特征": "65㎡公寓 | 单身 | 木地板", "效率": "覆盖率:85%\\n日均清扫:45㎡\\n漏扫区域:沙发底部（高度不足）", "耗材": "主刷寿命:剩余60天\\nHEPA滤网:剩余40%", "对比": "优于65%同面积用户（清洁频率更高）"}
+[2026-03-05 18:05:50,823]-[INFO]-[middleware.py:26]-[tool monitor]执行工具：rag_summarize
+[2026-03-05 18:05:50,824]-[INFO]-[middleware.py:27]-[tool monitor]传入参数：{'query': '扫地机器人维护保养建议'}
+[2026-03-05 18:05:56,413]-[INFO]-[middleware.py:30]-[tool monitor]工具rag_summarize调用成功
+[2026-03-05 18:05:56,415]-[INFO]-[middleware.py:44]-[log_before_model]即将调用模型，带有11条消息。
+[2026-03-05 18:05:56,415]-[DEBUG]-[middleware.py:46]-[log_before_model]ToolMessage | 定期清理滤网、拖布等配件；避免使用腐蚀性强的清洁剂，可选用专用清洁液；确保电机散热孔不被遮挡以保护电机寿命；检查机身防水等级（建议≥IPX4）以应对潮湿环境；日常清洁使用节能模式以延长续航。
